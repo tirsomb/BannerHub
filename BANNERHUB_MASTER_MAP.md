@@ -2296,7 +2296,7 @@ The APK includes the GameSir BLE controller SDK, which embeds Firebase/Google pr
 | Firebase project ID | `gamesir-8c76b` |
 | Google App ID | `1:304891727788:android:e27ed4a7a22bdbc9adb409` |
 | GCM Sender ID | `304891727788` |
-| Google API Key | `AIzaSyD2bJl2Lh1TLgbvZHpA7GsquBg5Eko3X7g` |
+| Google API Key | `[REDACTED; inject from Secret Manager at runtime]` |
 | OAuth Web Client ID | `304891727788-1lqj59qoj25o37viksnkuacccc6jhgg8.apps.googleusercontent.com` |
 
 These belong to GameSir's Firebase project, inherited by the XiaoJi launcher base and carried through the PUBG-disguised BannerHub distribution.
@@ -5599,8 +5599,8 @@ Sensor list includes: name, type, vendor, resolution, maxRange, minDelay for eve
 |---|---|
 | `google_app_id` | `1:304891727788:android:e27ed4a7a22bdbc9adb409` |
 | `gcm_defaultSenderId` | `304891727788` |
-| `google_api_key` | `AIzaSyD2bJl2Lh1TLgbvZHpA7GsquBg5Eko3X7g` |
-| `google_crash_reporting_api_key` | `AIzaSyD2bJl2Lh1TLgbvZHpA7GsquBg5Eko3X7g` |
+| `google_api_key` | `[REDACTED; inject from Secret Manager at runtime]` |
+| `google_crash_reporting_api_key` | `[REDACTED; inject from Secret Manager at runtime]` |
 | `default_web_client_id` | `304891727788-1lqj59qoj25o37viksnkuacccc6jhgg8.apps.googleusercontent.com` |
 | `project_id` | `gamesir-8c76b` |
 
@@ -7626,7 +7626,7 @@ UDP JSON-based monitoring client for Wine processes. Allows Android side to insp
 | Key | Value |
 |-----|-------|
 | `google_app_id` | `1:304891727788:android:e27ed4a7a22bdbc9adb409` |
-| `google_api_key` | `AIzaSyD2bJl2Lh1TLgbvZHpA7GsquBg5Eko3X7g` |
+| `google_api_key` | `[REDACTED; inject from Secret Manager at runtime]` |
 | `google_storage_bucket` | `gamesir-8c76b.firebasestorage.app` |
 | `default_web_client_id` | `304891727788-1lqj59qoj25o37viksnkuacccc6jhgg8.apps.googleusercontent.com` |
 
